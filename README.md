@@ -1,1 +1,1 @@
-# Thaurn_Hrithick_Ahoum_Assignment
+# Tharun_Hrithick_Ahoum_Assignment
