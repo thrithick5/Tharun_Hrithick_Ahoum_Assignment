@@ -131,11 +131,6 @@ def main() -> None:
             "scoring_anchor_low": low_anchor,
             "scoring_anchor_high": high_anchor,
         })
-        # normalize dict: keep anchor fields present
-        records[-1]["scoring_anchor_low"] = low_anchor
-        records[-1]["scoring_anchor_high"] = high_anchor
-        records[-1].pop("low_anchor", None)
-        records[-1].pop("high_anchor", None)
 
     with open(OUT_CSV, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=OUTPUT_COLUMNS)
