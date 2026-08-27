@@ -8,10 +8,34 @@ outputs with confidence + evidence, and **abstains** instead of inventing
 scores.
 
 ## Highlights
-- **Part 1 — audit & enrich**: deterministic, reproducible preprocessing that
-  normalizes rows, flags container/header-like rows, classifies each facet
-  (`facet_type`, `conversation_observable`, `sensitivity`, `abstention_reason`),
-  and writes `data/enriched_facets.csv` (399 rows) + `data/audit_summary.txt`.
+- **Part 1 — audit & enrich**: A deterministic and reproducible preprocessing pipeline:
+
+- Parses the supplied single-column facet catalogue.
+
+- Preserves the original facet value.
+
+- Normalizes facet names.
+
+- Detects container/header-like rows.
+
+- Classifies facets by type.
+
+- Determines whether a facet is observable from conversation.
+
+- Flags sensitive/non-observable facets.
+
+- Generates abstention reasons.
+
+- Writes an enriched facet catalogue.
+
+Generated outputs:
+
+```text
+
+data/enriched_facets.csv
+
+data/audit_summary.txt
+```
 - **Part 2 — scoring**: retrieve -> gate -> compact-batch -> score -> parse ->
   merge. Never sends the whole catalogue anywhere; scales conceptually to
   5,000+ (see *Scale note*).
