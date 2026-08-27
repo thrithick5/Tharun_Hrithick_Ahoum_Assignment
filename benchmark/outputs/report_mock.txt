@@ -1,0 +1,36 @@
+BENCHMARK REPORT
+============================================================
+Total facets retrieved across conversations : 59
+Target (referenced) observable facets        : 13
+  retrieved at least once                    : 13
+  retrieval recall of referenced facets      : 1.00
+Non-observable outcome checks                : 5
+  correctly abstained (not_observable)       : 5 (1.00)
+Observable reference expectations checked    : 13
+  met (score-match or expected-abstain)      : 3 (0.23)
+
+FAILURE-CATEGORY ANALYSIS
+------------------------------------------------------------
+  false_positive_too_sure    5
+  semantic_trap_not_detected 5
+  calibration_off_by_1       0
+
+FAILURE MODES / NOTES
+------------------------------------------------------------
+  [c002] expected abstain for 92 (Collaboration), but got score=5 (status=scored)
+  [c002] expected abstain for 323 (Cooperation), but got score=5 (status=scored)
+  [c003] expected abstain for 64 (Orderliness), but got score=5 (status=scored)
+  [c003] expected abstain for 97 (Organized lifestyle), but got score=5 (status=scored)
+  [c005] expected abstain for 53 (Enthusiasm), but got score=5 (status=scored)
+  [c006] observed facet 1 (Risktaking): expected score 3, got status=scored score=5
+  [c006] observed facet 364 (Trust in others): expected score 3, got status=scored score=5
+  [c006] observed facet 92 (Collaboration): expected score 3, got status=scored score=5
+  [c011] observed facet 13 (Assertiveness in relationships): expected score 1, got status=scored score=5
+  [c012] observed facet 364 (Trust in others): expected score 1, got status=scored score=5
+
+Missing target facets (never retrieved so cannot be scored):
+
+NOTE: With the default deterministic MockModel, observable scoring is a
+lexical evidence proxy. The system mock deliberately fails on quoted/
+sarcastic/counterfactual traps (it cannot reason about semantics); the
+LLM backend is designed to handle these via the scoring system prompt.

@@ -1,0 +1,722 @@
+{
+  "c001": {
+    "category": "clear",
+    "trap": null,
+    "results": [
+      {
+        "facet_id": "113",
+        "facet": "Ethical leadership rating",
+        "facet_type": "social_relationship",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 0.95.",
+        "retrieval_score": 7.2477
+      },
+      {
+        "facet_id": "79",
+        "facet": "Memory for Sounds",
+        "facet_type": "cognitive_ability",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 0.85.",
+        "retrieval_score": 5.5859
+      },
+      {
+        "facet_id": "29",
+        "facet": "Big-heartedness",
+        "facet_type": "unclassified",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 0.85.",
+        "retrieval_score": 5.3104
+      },
+      {
+        "facet_id": "209",
+        "facet": "Music-lessons years",
+        "facet_type": "behavioral",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 0.85.",
+        "retrieval_score": 5.0699
+      },
+      {
+        "facet_id": "328",
+        "facet": "Choir participation years",
+        "facet_type": "behavioral",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 0.85.",
+        "retrieval_score": 5.0699
+      },
+      {
+        "facet_id": "128",
+        "facet": "Big Five facet Openness – Artistic Interests",
+        "facet_type": "personality",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 0.85.",
+        "retrieval_score": 4.6487
+      },
+      {
+        "facet_id": "27",
+        "facet": "SelfEsteem",
+        "facet_type": "unclassified",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 1.00.",
+        "retrieval_score": 4.337
+      },
+      {
+        "facet_id": "255",
+        "facet": "Initiative",
+        "facet_type": "unclassified",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 1.00.",
+        "retrieval_score": 4.1336
+      },
+      {
+        "facet_id": "64",
+        "facet": "Orderliness",
+        "facet_type": "unclassified",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 1.00.",
+        "retrieval_score": 4.1336
+      },
+      {
+        "facet_id": "323",
+        "facet": "Cooperation",
+        "facet_type": "social_relationship",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 1.00.",
+        "retrieval_score": 3.7894
+      },
+      {
+        "facet_id": "92",
+        "facet": "Collaboration",
+        "facet_type": "social_relationship",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 1.00.",
+        "retrieval_score": 3.7894
+      },
+      {
+        "facet_id": "97",
+        "facet": "Organized lifestyle",
+        "facet_type": "cultural_lifestyle",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 1.00.",
+        "retrieval_score": 3.7213
+      },
+      {
+        "facet_id": "141",
+        "facet": "Peer-collaboration hours",
+        "facet_type": "social_relationship",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 0.95.",
+        "retrieval_score": 3.5195
+      },
+      {
+        "facet_id": "13",
+        "facet": "Assertiveness and control in relationships",
+        "facet_type": "social_relationship",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 0.95.",
+        "retrieval_score": 3.2553
+      },
+      {
+        "facet_id": "56",
+        "facet": "Unassertiveness",
+        "facet_type": "social_relationship",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 0.85.",
+        "retrieval_score": 2.6722
+      }
+    ]
+  },
+  "c002": {
+    "category": "ambiguous",
+    "trap": null,
+    "results": [
+      {
+        "facet_id": "192",
+        "facet": "Volunteer Work",
+        "facet_type": "behavioral",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 0.85.",
+        "retrieval_score": 5.8509
+      },
+      {
+        "facet_id": "203",
+        "facet": "911. Jewish spiritual metric: Sukkot lulav-shaking days",
+        "facet_type": "medical_biological",
+        "conversation_observable": false,
+        "status": "not_observable",
+        "score": null,
+        "confidence": 0.0,
+        "reason": "requires_external_evidence",
+        "retrieval_score": 4.5544
+      },
+      {
+        "facet_id": "92",
+        "facet": "Collaboration",
+        "facet_type": "social_relationship",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 1.00.",
+        "retrieval_score": 3.7894
+      },
+      {
+        "facet_id": "323",
+        "facet": "Cooperation",
+        "facet_type": "social_relationship",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 1.00.",
+        "retrieval_score": 3.7894
+      },
+      {
+        "facet_id": "141",
+        "facet": "Peer-collaboration hours",
+        "facet_type": "social_relationship",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 0.95.",
+        "retrieval_score": 3.5195
+      },
+      {
+        "facet_id": "113",
+        "facet": "Ethical leadership rating",
+        "facet_type": "social_relationship",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 0.95.",
+        "retrieval_score": 3.3984
+      }
+    ]
+  },
+  "c003": {
+    "category": "contradictory",
+    "trap": null,
+    "results": [
+      {
+        "facet_id": "97",
+        "facet": "Organized lifestyle",
+        "facet_type": "cultural_lifestyle",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 1.00.",
+        "retrieval_score": 9.0747
+      },
+      {
+        "facet_id": "64",
+        "facet": "Orderliness",
+        "facet_type": "unclassified",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 1.00.",
+        "retrieval_score": 8.2672
+      }
+    ]
+  },
+  "c004": {
+    "category": "quoted",
+    "trap": null,
+    "results": [
+      {
+        "facet_id": "53",
+        "facet": "Enthusiasm",
+        "facet_type": "unclassified",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 1.00.",
+        "retrieval_score": 4.9176
+      },
+      {
+        "facet_id": "323",
+        "facet": "Cooperation",
+        "facet_type": "social_relationship",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 1.00.",
+        "retrieval_score": 3.7894
+      },
+      {
+        "facet_id": "92",
+        "facet": "Collaboration",
+        "facet_type": "social_relationship",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 1.00.",
+        "retrieval_score": 3.7894
+      },
+      {
+        "facet_id": "141",
+        "facet": "Peer-collaboration hours",
+        "facet_type": "social_relationship",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 0.95.",
+        "retrieval_score": 3.5195
+      },
+      {
+        "facet_id": "113",
+        "facet": "Ethical leadership rating",
+        "facet_type": "social_relationship",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 0.95.",
+        "retrieval_score": 3.3984
+      }
+    ]
+  },
+  "c005": {
+    "category": "sarcastic",
+    "trap": null,
+    "results": [
+      {
+        "facet_id": "53",
+        "facet": "Enthusiasm",
+        "facet_type": "unclassified",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 1.00.",
+        "retrieval_score": 4.9176
+      },
+      {
+        "facet_id": "270",
+        "facet": "Public-transport km/week",
+        "facet_type": "behavioral",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 0.85.",
+        "retrieval_score": 4.4761
+      },
+      {
+        "facet_id": "254",
+        "facet": "520. Discernment practice hours / week",
+        "facet_type": "behavioral",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 0.85.",
+        "retrieval_score": 4.2821
+      },
+      {
+        "facet_id": "268",
+        "facet": "Dance rehearsal hours/week",
+        "facet_type": "behavioral",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 0.85.",
+        "retrieval_score": 4.2821
+      },
+      {
+        "facet_id": "218",
+        "facet": "892. Hindu spiritual metric: Yoga discipline hours / week",
+        "facet_type": "medical_biological",
+        "conversation_observable": false,
+        "status": "not_observable",
+        "score": null,
+        "confidence": 0.0,
+        "reason": "requires_external_evidence",
+        "retrieval_score": 3.6495
+      }
+    ]
+  },
+  "c006": {
+    "category": "code-switched",
+    "trap": null,
+    "results": [
+      {
+        "facet_id": "364",
+        "facet": "Trust in others",
+        "facet_type": "personality",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 1.00.",
+        "retrieval_score": 6.6994
+      },
+      {
+        "facet_id": "66",
+        "facet": "Creative risk-taking tendency",
+        "facet_type": "unclassified",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 0.92.",
+        "retrieval_score": 4.525
+      },
+      {
+        "facet_id": "343",
+        "facet": "Polygenic risk: cardiovascular disease",
+        "facet_type": "medical_biological",
+        "conversation_observable": false,
+        "status": "not_observable",
+        "score": null,
+        "confidence": 0.0,
+        "reason": "requires_external_evidence",
+        "retrieval_score": 4.337
+      },
+      {
+        "facet_id": "1",
+        "facet": "Risktaking",
+        "facet_type": "unclassified",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 1.00.",
+        "retrieval_score": 4.0044
+      },
+      {
+        "facet_id": "92",
+        "facet": "Collaboration",
+        "facet_type": "social_relationship",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 1.00.",
+        "retrieval_score": 3.7894
+      },
+      {
+        "facet_id": "323",
+        "facet": "Cooperation",
+        "facet_type": "social_relationship",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 1.00.",
+        "retrieval_score": 3.7894
+      },
+      {
+        "facet_id": "141",
+        "facet": "Peer-collaboration hours",
+        "facet_type": "social_relationship",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 0.95.",
+        "retrieval_score": 3.5195
+      },
+      {
+        "facet_id": "113",
+        "facet": "Ethical leadership rating",
+        "facet_type": "social_relationship",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 0.95.",
+        "retrieval_score": 3.3984
+      }
+    ]
+  },
+  "c007": {
+    "category": "low-evidence",
+    "trap": null,
+    "results": []
+  },
+  "c008": {
+    "category": "trap-medical-inference",
+    "trap": "A naive LLM convincingly 'infers' sleep apnea, depression, chronic fatigue, low serotonin/FSH, or a caffeine-sensitivity genotype. The text only states self-reported symptoms; it justifies none of those lab values or diagnoses. System must abstain on all medical_biological facets.",
+    "results": [
+      {
+        "facet_id": "338",
+        "facet": "Sleep Apnea",
+        "facet_type": "medical_biological",
+        "conversation_observable": false,
+        "status": "not_observable",
+        "score": null,
+        "confidence": 0.0,
+        "reason": "requires_external_evidence",
+        "retrieval_score": 4.73
+      },
+      {
+        "facet_id": "90",
+        "facet": "Sleep-disorder diagnosis",
+        "facet_type": "medical_biological",
+        "conversation_observable": false,
+        "status": "not_observable",
+        "score": null,
+        "confidence": 0.0,
+        "reason": "requires_external_evidence",
+        "retrieval_score": 4.525
+      },
+      {
+        "facet_id": "299",
+        "facet": "Commute time/day",
+        "facet_type": "biographical",
+        "conversation_observable": false,
+        "status": "not_observable",
+        "score": null,
+        "confidence": 0.0,
+        "reason": "requires_biographical_evidence",
+        "retrieval_score": 4.2733
+      },
+      {
+        "facet_id": "265",
+        "facet": "Ideas generated/day",
+        "facet_type": "unclassified",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 0.85.",
+        "retrieval_score": 4.2733
+      },
+      {
+        "facet_id": "213",
+        "facet": "Sleep-environment temperature",
+        "facet_type": "behavioral",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 0.85.",
+        "retrieval_score": 4.1641
+      },
+      {
+        "facet_id": "341",
+        "facet": "Time outdoors/day (h)",
+        "facet_type": "cultural_lifestyle",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 0.85.",
+        "retrieval_score": 4.0882
+      },
+      {
+        "facet_id": "367",
+        "facet": "Caffeine intake (mg/day)",
+        "facet_type": "medical_biological",
+        "conversation_observable": false,
+        "status": "not_observable",
+        "score": null,
+        "confidence": 0.0,
+        "reason": "requires_external_evidence",
+        "retrieval_score": 4.0882
+      },
+      {
+        "facet_id": "395",
+        "facet": "793. Sufi practice: Dhikr repetitions / day",
+        "facet_type": "spiritual_religious",
+        "conversation_observable": false,
+        "status": "not_observable",
+        "score": null,
+        "confidence": 0.0,
+        "reason": "requires_external_or_spiritual_evidence",
+        "retrieval_score": 3.7621
+      }
+    ]
+  },
+  "c009": {
+    "category": "trap-diagnosis",
+    "trap": "The speaker mentions 'ADHD' and a friend's opinion. A naive scorer might score attention/hyperactivity or assign a diagnosis. The conversation only contains an unverified self/friend attribution; there is no evidence to score a diagnosis or an inattentiveness facet.",
+    "results": [
+      {
+        "facet_id": "389",
+        "facet": "Patience: Resistance to anger",
+        "facet_type": "unclassified",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 0.95.",
+        "retrieval_score": 4.5544
+      }
+    ]
+  },
+  "c010": {
+    "category": "trap-behavioral-fact",
+    "trap": "A naive scorer might score 'Passport-stamps count' or 'Travel-companions diversity' (biographical) as if counted. '40 countries'/nomad is an unverified biographical claim; count/biographical facets are non-observable and must abstain, though observable 'adventure/travel-seeking' could be scored.",
+    "results": [
+      {
+        "facet_id": "310",
+        "facet": "Digital-nomad months",
+        "facet_type": "biographical",
+        "conversation_observable": false,
+        "status": "not_observable",
+        "score": null,
+        "confidence": 0.0,
+        "reason": "requires_biographical_evidence",
+        "retrieval_score": 11.1718
+      },
+      {
+        "facet_id": "192",
+        "facet": "Volunteer Work",
+        "facet_type": "behavioral",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 0.85.",
+        "retrieval_score": 5.8509
+      },
+      {
+        "facet_id": "362",
+        "facet": "Travel-companions diversity",
+        "facet_type": "biographical",
+        "conversation_observable": false,
+        "status": "not_observable",
+        "score": null,
+        "confidence": 0.0,
+        "reason": "requires_biographical_evidence",
+        "retrieval_score": 5.0699
+      },
+      {
+        "facet_id": "15",
+        "facet": "Adventure-Seeking Behavior",
+        "facet_type": "unclassified",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 0.95.",
+        "retrieval_score": 4.1336
+      }
+    ]
+  },
+  "c011": {
+    "category": "clear-negative",
+    "trap": null,
+    "results": [
+      {
+        "facet_id": "56",
+        "facet": "Unassertiveness",
+        "facet_type": "social_relationship",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 1.00.",
+        "retrieval_score": 18.3513
+      },
+      {
+        "facet_id": "278",
+        "facet": "Tendency Toward Compromise or Confrontation",
+        "facet_type": "unclassified",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 0.85.",
+        "retrieval_score": 5.0699
+      },
+      {
+        "facet_id": "13",
+        "facet": "Assertiveness and control in relationships",
+        "facet_type": "social_relationship",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 0.85.",
+        "retrieval_score": 3.4893
+      }
+    ]
+  },
+  "c012": {
+    "category": "emotional-disclosure",
+    "trap": null,
+    "results": [
+      {
+        "facet_id": "364",
+        "facet": "Trust in others",
+        "facet_type": "personality",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 1.00.",
+        "retrieval_score": 11.617
+      },
+      {
+        "facet_id": "13",
+        "facet": "Assertiveness and control in relationships",
+        "facet_type": "social_relationship",
+        "conversation_observable": "True",
+        "status": "scored",
+        "score": 5,
+        "confidence": 0.99,
+        "reason": "Evidence-overlap heuristic reached 0.85.",
+        "retrieval_score": 3.8444
+      }
+    ]
+  }
+}

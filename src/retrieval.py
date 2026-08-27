@@ -34,6 +34,41 @@ _BM25_B = 0.4
 
 _TOKEN_RE = re.compile(r"[a-z0-9]+")
 
+# Alias / routing expansion: real-world behavioural language that should
+# surface a not-verbatim facet name. This is the "taxonomy/rules" retrieval
+# path in addition to raw lexical matching (see DECISIONS.md). Keys match
+# substrings of a facet's normalized name.
+ROUTING_ALIASES = {
+    "assertiveness": "speak up confront decisive decision stand up direct firm insist confident",
+    "unassertiveness": "avoid confrontation say yes passive timid meek won't disagree",
+    "initiative": "organize lead start proactive volunteer took charge first",
+    "collaboration": "team together group partner coordinate cooperate",
+    "cooperation": "team together group agree help coordinate",
+    "leadership": "lead manage direct organize in charge team",
+    "risktaking": "risk gamble bet adventure danger bold",
+    "selfesteem": "confident worth good enough doubt",
+    "orderliness": "organized tidy plan spreadsheet routine neat mess",
+    "organized": "organized tidy plan spreadsheet routine neat mess schedule",
+    "trust": "trust believe rely guard up depend",
+    "enthusiasm": "excited love passionate cheerful upbeat",
+    "depression": "sad hopeless low empty no energy down",
+    "competition": "win compete better than rival",
+    "dishonesty": "lie cheat dishonest hid deceive",
+    "warm-heartedness": "warm kind care loyal generous gentle",
+    "patience": "patient calm wait anger temper",
+    "adventure-seeking": "travel explore thrill adventure excitement",
+    "environment": "nature outdoor green",
+}
+
+
+def _routing_expansion(normalized: str, facet_type: str) -> str:
+    """Return a 2nd searchable field of routing aliases for a facet."""
+    parts = []
+    for key, alts in ROUTING_ALIASES.items():
+        if key in normalized or key.replace("-", " ") in normalized:
+            parts.append(alts)
+    return " ".join(parts)
+
 
 def _tokens(text: str) -> list[str]:
     """Lowercase alphanumeric tokens, dropping stopwords and 1-2 char tokens.
@@ -100,8 +135,9 @@ class FacetIndex:
 
     @staticmethod
     def _text(f: dict) -> str:
-        # Combine normalized name + type for lexical richness.
-        return f"{f.get('normalized', '')} {f.get('facet_type', '')}"
+        # Combine normalized name + routing aliases + type for lexical richness.
+        norm = f.get('normalized', '')
+        return f"{norm} {_routing_expansion(norm, f.get('facet_type', ''))} {f.get('facet_type', '')}"
 
     # -- lexical (BM25) ----------------------------------------------------
     def bm25_topk(self, query: str, k: int) -> list[tuple[float, dict]]:
