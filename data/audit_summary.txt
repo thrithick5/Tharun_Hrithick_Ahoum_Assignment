@@ -1,0 +1,59 @@
+FACET CATALOGUE AUDIT SUMMARY
+==================================================
+Source rows (excl header): 399
+Empty rows: 0
+Container/header rows flagged: 22
+
+Facet type distribution:
+  unclassified           181
+  medical_biological     57
+  cognitive_ability      40
+  behavioral             29
+  social_relationship    24
+  malformed              22
+  spiritual_religious    16
+  psychometric           10
+  personality            8
+  biographical           7
+  cultural_lifestyle     5
+
+Conversation-observable:
+  True   297
+  False  102
+
+Sensitivity distribution:
+  low      319
+  high     64
+  medium   16
+
+Container/header-like rows flagged (not scored):
+  - 'Democratic Leadership:'
+  - 'Relationship Building Themes:'
+  - 'Numerical Reasoning Subcomponents:'
+  - 'Affiliation Motivation:'
+  - 'Innovation and Creativity Components:'
+  - 'Work Styles'
+  - 'Leadership Potential:'
+  - 'Listening Skills Subcomponents:'
+  - 'Psychomotor Ability Subcomponents:'
+  - 'HEXACO Personality Inventory Facets:'
+  - 'Behavioral Tendencies and Subcomponents:'
+  - 'Adaptability and Flexibility Subcomponents:'
+  - 'Transactional Leadership:'
+  - 'Leadership Styles and Behaviors:'
+  - 'Adaptability and Flexibility:'
+  - 'Time Orientation End Points:'
+  - 'Conscientiousness Facets:'
+  - 'Motivational Drivers:'
+  - 'Numerical Reasoning:'
+  - 'Leadership Styles:'
+  - 'Additional Common Parameters and Their End Points:'
+  - 'Computer Skills:'
+
+Observed problems this pipeline handles:
+  1. Header/container rows masquerading as facets -> is_container=True
+  2. Leading catalogue numbers ('800. Sufi practice ...') -> stripped in normalized
+  3. Mixed-case / non-ASCII punctuation ('Bahá’í', en-dash) -> normalized
+  4. Exotic non-observable metrics (lab, spiritual, biographical) -> kept but
+     flagged conversation_observable=False so the scorer abstains, never invents.
+  5. Section trailers like 'Subcomponents:' -> container detection.

@@ -1,0 +1,400 @@
+facet_id,raw_facet,normalized,facet_type,conversation_observable,sensitivity,is_malformed,is_container,abstention_reason,scoring_anchor_low,scoring_anchor_high
+1,Risktaking,risktaking,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+2,Naivety,naivety,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+3,Acidity,acidity,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+4,Democratic Leadership:,democratic leadership:,malformed,False,low,True,True,container/header row,n-a,n-a
+5,Common-sense,common-sense,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+6,Hesitation,hesitation,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+7,Discontentment,discontentment,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+8,Overprotectiveness,overprotectiveness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+9,Merriness,merriness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+10,Emotionalism,emotionalism,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+11,Self-improvement,self-improvement,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+12,Statistical Reasoning,statistical reasoning,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+13,Assertiveness and control in relationships,assertiveness and control in relationships,social_relationship,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+14,Cunningness,cunningness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+15,Adventure-Seeking Behavior,adventure-seeking behavior,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+16,Compassion Fatigue,compassion fatigue,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+17,Moroseness,moroseness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+18,Specialist,specialist,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+19,Aloofness,aloofness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+20,Genuine,genuine,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+21,Determinedness,determinedness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+22,HonestyHumility:,honestyhumility:,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+23,Relationship Building Themes:,relationship building themes:,malformed,False,low,True,True,container/header row,n-a,n-a
+24,Pure Challenge,pure challenge,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+25,Numerical Reasoning Subcomponents:,numerical reasoning subcomponents:,malformed,False,low,True,True,container/header row,n-a,n-a
+26,Openness,openness,personality,True,low,False,False,,Rarely/never indicated by anything the person says,Consistently and strongly indicated in how they speak/behave
+27,SelfEsteem,selfesteem,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+28,Comparing alphanumeric data,comparing alphanumeric data,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+29,Big-heartedness,big-heartedness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+30,Compulsive activities,compulsive activities,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+31,Disrespect,disrespect,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+32,FSH level,fsh level,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+33,Self Perspective,self perspective,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+34,Desperation,desperation,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+35,Affiliation Motivation:,affiliation motivation:,malformed,False,low,True,True,container/header row,n-a,n-a
+36,Anatomy knowledge,anatomy knowledge,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+37,Passive-Aggressive,passive-aggressive,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+38,Presence of Spiritual Pain,presence of spiritual pain,spiritual_religious,False,medium,False,False,requires_external_or_spiritual_evidence,cannot-be-scored,cannot-be-scored
+39,Role of Spirituality in Community Involvement,role of spirituality in community involvement,spiritual_religious,False,medium,False,False,requires_external_or_spiritual_evidence,cannot-be-scored,cannot-be-scored
+40,Structure,structure,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+41,Eco-tourism trips,eco-tourism trips,behavioral,True,low,False,False,,No or negligible evidence of the behavior in this conversation,"Frequent, explicit evidence of the behavior in this conversation"
+42,Chivalrousness,chivalrousness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+43,Pilgrimage participation count,pilgrimage participation count,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+44,Mindfulness facet: Observing,mindfulness facet: observing,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+45,Submissiveness,submissiveness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+46,Training-cycle length,training-cycle length,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+47,Sensitiveness,sensitiveness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+48,Negative Affect Frequency,negative affect frequency,behavioral,True,low,False,False,,No or negligible evidence of the behavior in this conversation,"Frequent, explicit evidence of the behavior in this conversation"
+49,Innovation and Creativity Components:,innovation and creativity components:,malformed,False,low,True,True,container/header row,n-a,n-a
+50,Achievement Motivation:,achievement motivation:,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+51,Feedback-giving frequency,feedback-giving frequency,behavioral,True,low,False,False,,No or negligible evidence of the behavior in this conversation,"Frequent, explicit evidence of the behavior in this conversation"
+52,Dance-cardio sessions,dance-cardio sessions,behavioral,True,low,False,False,,No or negligible evidence of the behavior in this conversation,"Frequent, explicit evidence of the behavior in this conversation"
+53,Enthusiasm,enthusiasm,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+54,Psychological construct: Social Desirability tendency,psychological construct: social desirability tendency,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+55,Inattentiveness,inattentiveness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+56,Unassertiveness,unassertiveness,social_relationship,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+57,Decision-making decisiveness,decision-making decisiveness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+58,Sense-of-coherence score,sense-of-coherence score,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+59,Justice-mindedness,justice-mindedness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+60,Subscription count,subscription count,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+61,Depression Symptoms,depression symptoms,psychometric,True,low,False,False,,Little-to-no self-report aligns with the construct,Self-report strongly and consistently aligns with the construct
+62,Spatial perception,spatial perception,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+63,Brevity,brevity,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+64,Orderliness,orderliness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+65,Multiculturalism,multiculturalism,cultural_lifestyle,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+66,Creative risk-taking tendency,creative risk-taking tendency,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+67,Inefficiency,inefficiency,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+68,Network basics,network basics,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+69,Alphabetical filing skills,alphabetical filing skills,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+70,Work Styles,work styles,malformed,False,low,True,True,container/header row,n-a,n-a
+71,Character strength: Perseverance,character strength: perseverance,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+72,Competition,competition,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+73,Logical Sequence Identification,logical sequence identification,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+74,Sustainable-transport usage,sustainable-transport usage,behavioral,True,low,False,False,,No or negligible evidence of the behavior in this conversation,"Frequent, explicit evidence of the behavior in this conversation"
+75,Hardworking,hardworking,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+76,Emotional-intelligence measure: Impulsiveness,emotional-intelligence measure: impulsiveness,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+77,Dishonesty,dishonesty,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+78,Preferred epistemology,preferred epistemology,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+79,Memory for Sounds,memory for sounds,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+80,Sportsmanship rating,sportsmanship rating,social_relationship,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+81,Immaturity,immaturity,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+82,Health-literacy level,health-literacy level,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+83,Estimating Calculations,estimating calculations,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+84,Depression: Feelings of sadness and hopelessness,depression: feelings of sadness and hopelessness,psychometric,True,low,False,False,,Little-to-no self-report aligns with the construct,Self-report strongly and consistently aligns with the construct
+85,Synthesis of information,synthesis of information,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+86,Leadership Potential:,leadership potential:,malformed,False,low,True,True,container/header row,n-a,n-a
+87,Ethical standards,ethical standards,social_relationship,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+88,High-spiritedness,high-spiritedness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+89,Critical reasoning,critical reasoning,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+90,Sleep-disorder diagnosis,sleep-disorder diagnosis,medical_biological,False,high,True,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+91,Listening Skills Subcomponents:,listening skills subcomponents:,malformed,False,low,True,True,container/header row,n-a,n-a
+92,Collaboration,collaboration,social_relationship,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+93,Precision of Movements,precision of movements,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+94,Social Boldness,social boldness,social_relationship,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+95,Auditory memory,auditory memory,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+96,Psychomotor Ability Subcomponents:,psychomotor ability subcomponents:,malformed,False,low,True,True,container/header row,n-a,n-a
+97,Organized lifestyle,organized lifestyle,cultural_lifestyle,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+98,Skill-endorsements count,skill-endorsements count,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+99,Mysteriousness,mysteriousness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+100,Cultural Identity,cultural identity,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+101,Intrinsic Motivation,intrinsic motivation,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+102,Impartial-mindedness,impartial-mindedness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+103,Burnout Symptoms,burnout symptoms,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+104,Holiness,holiness,spiritual_religious,False,medium,False,False,requires_external_or_spiritual_evidence,cannot-be-scored,cannot-be-scored
+105,Selfcontrol,selfcontrol,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+106,SelfDirectedness,selfdirectedness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+107,Encouraging participation,encouraging participation,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+108,Impracticalness,impracticalness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+109,Meeting Deadlines,meeting deadlines,behavioral,True,low,False,False,,No or negligible evidence of the behavior in this conversation,"Frequent, explicit evidence of the behavior in this conversation"
+110,Data Analysis,data analysis,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+111,Social Interaction Skills,social interaction skills,social_relationship,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+112,Psychoticism,psychoticism,psychometric,True,low,False,False,,Little-to-no self-report aligns with the construct,Self-report strongly and consistently aligns with the construct
+113,Ethical leadership rating,ethical leadership rating,social_relationship,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+114,Slothfulness,slothfulness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+115,Happiness,happiness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+116,Contentment Levels,contentment levels,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+117,Neuroticism,neuroticism,psychometric,True,low,False,False,,Little-to-no self-report aligns with the construct,Self-report strongly and consistently aligns with the construct
+118,Desire for excellence,desire for excellence,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+119,Perceiving,perceiving,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+120,Liberalism,liberalism,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+121,Inversion comfort level,inversion comfort level,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+122,Affection,affection,social_relationship,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+123,Numeric Filing Skills,numeric filing skills,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+124,Martyrdom,martyrdom,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+125,Parathyroid-hormone level,parathyroid-hormone level,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+126,Seeking approval,seeking approval,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+127,Judging (J):,judging (j):,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+128,Big Five facet Openness – Artistic Interests,big five facet openness – artistic interests,personality,True,low,False,False,,Rarely/never indicated by anything the person says,Consistently and strongly indicated in how they speak/behave
+129,Psychological construct: Operant-Learning rate,psychological construct: operant-learning rate,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+130,Psychological construct: Need for Achievement level,psychological construct: need for achievement level,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+131,Cantankerousness,cantankerousness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+132,Material properties knowledge,material properties knowledge,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+133,Hostility,hostility,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+134,Independence,independence,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+135,800. Sufi practice: Sufi retreat attendance count,sufi practice: sufi retreat attendance count,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+136,Chromatin-accessibility score,chromatin-accessibility score,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+137,644. Spiritual virtue: Humility practice index,spiritual virtue: humility practice index,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+138,754. I Ching hexagram 36 resonance level,i ching hexagram 36 resonance level,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+139,Well-being component: Engagement,well-being component: engagement,psychometric,True,low,False,False,,Little-to-no self-report aligns with the construct,Self-report strongly and consistently aligns with the construct
+140,Need for social interaction,need for social interaction,social_relationship,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+141,Peer-collaboration hours,peer-collaboration hours,social_relationship,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+142,Arts and Humanities,arts and humanities,cultural_lifestyle,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+143,596. Religious practice: Quran khatam cycles per year,religious practice: quran khatam cycles per year,spiritual_religious,False,medium,False,False,requires_external_or_spiritual_evidence,cannot-be-scored,cannot-be-scored
+144,926. Bahá’í spiritual metric: Ridván festival participation,bah spiritual metric: ridv n festival participation,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+145,Compassion,compassion,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+146,Information Retention,information retention,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+147,Eye-contact duration,eye-contact duration,social_relationship,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+148,Self-righteousness,self-righteousness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+149,General Mood and Attitude,general mood and attitude,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+150,Serotonin transporter availability,serotonin transporter availability,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+151,Contribution to Group Goals,contribution to group goals,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+152,Dignity,dignity,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+153,HEXACO Personality Inventory Facets:,hexaco personality inventory facets:,malformed,False,low,True,True,container/header row,n-a,n-a
+154,Evaluating Solutions,evaluating solutions,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+155,Input,input,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+156,Discreteness,discreteness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+157,607. Energy-healing practice: Reiki sessions / year,energy-healing practice: reiki sessions / year,spiritual_religious,False,medium,False,False,requires_external_or_spiritual_evidence,cannot-be-scored,cannot-be-scored
+158,692. Astrology: Rising sign is Scorpio,astrology: rising sign is scorpio,spiritual_religious,False,medium,False,False,requires_external_or_spiritual_evidence,cannot-be-scored,cannot-be-scored
+159,Character strength: Social Intelligence,character strength: social intelligence,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+160,Bravery,bravery,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+161,Childhood Experiences,childhood experiences,biographical,False,high,False,False,requires_biographical_evidence,cannot-be-scored,cannot-be-scored
+162,Data-sharing consent level,data-sharing consent level,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+163,Vision-check frequency,vision-check frequency,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+164,Physical-violence exposure,physical-violence exposure,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+165,Macronutrient ratio: fat,macronutrient ratio: fat,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+166,Cooking and Culinary Arts,cooking and culinary arts,behavioral,True,low,False,False,,No or negligible evidence of the behavior in this conversation,"Frequent, explicit evidence of the behavior in this conversation"
+167,Language use,language use,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+168,Dance-style mastery diversity,dance-style mastery diversity,behavioral,True,low,False,False,,No or negligible evidence of the behavior in this conversation,"Frequent, explicit evidence of the behavior in this conversation"
+169,Satya Adherence,satya adherence,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+170,Ethnocentrism,ethnocentrism,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+171,Emotional Boundaries,emotional boundaries,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+172,Creativity in solutions,creativity in solutions,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+173,Psychological construct: Hope scale,psychological construct: hope scale,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+174,565. Practice frequency: Walking meditation,practice frequency: walking meditation,spiritual_religious,False,medium,False,False,requires_external_or_spiritual_evidence,cannot-be-scored,cannot-be-scored
+175,Depression (DEP),depression (dep),psychometric,True,low,False,False,,Little-to-no self-report aligns with the construct,Self-report strongly and consistently aligns with the construct
+176,Understanding Mathematical Concepts,understanding mathematical concepts,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+177,Hypomania (Ma),hypomania (ma),psychometric,True,low,False,False,,Little-to-no self-report aligns with the construct,Self-report strongly and consistently aligns with the construct
+178,Goal-Directed Behavior,goal-directed behavior,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+179,Depth of Emotional Connections,depth of emotional connections,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+180,Binding foundations index,binding foundations index,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+181,Ego Dissolution Frequency,ego dissolution frequency,behavioral,True,low,False,False,,No or negligible evidence of the behavior in this conversation,"Frequent, explicit evidence of the behavior in this conversation"
+182,Activator: Turning thoughts into action,activator: turning thoughts into action,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+183,967. Gnostic spiritual metric: Archon meditation frequency,gnostic spiritual metric: archon meditation frequency,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+184,Exemplariness,exemplariness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+185,Moral and Ethical Parameters:,moral and ethical parameters:,social_relationship,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+186,Submission:,submission:,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+187,Frankness,frankness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+188,Psychological construct: Psychological Safety climate,psychological construct: psychological safety climate,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+189,Psychological construct: Self-Compassion total,psychological construct: self-compassion total,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+190,Psychological construct: Executive-Function composite,psychological construct: executive-function composite,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+191,Rebelliousness,rebelliousness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+192,Volunteer Work,volunteer work,behavioral,True,low,False,False,,No or negligible evidence of the behavior in this conversation,"Frequent, explicit evidence of the behavior in this conversation"
+193,Intellect,intellect,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+194,Use of Mathematical Formulas,use of mathematical formulas,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+195,Coarseness,coarseness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+196,Behavioral Tendencies and Subcomponents:,behavioral tendencies and subcomponents:,malformed,False,low,True,True,container/header row,n-a,n-a
+197,Sensitivity,sensitivity,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+198,Divided Attention Ability,divided attention ability,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+199,Psychological construct: Acculturative Stress score,psychological construct: acculturative stress score,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+200,Dauntlessness,dauntlessness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+201,Concreteness,concreteness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+202,Hysteria (Hy),hysteria (hy),psychometric,True,low,False,False,,Little-to-no self-report aligns with the construct,Self-report strongly and consistently aligns with the construct
+203,911. Jewish spiritual metric: Sukkot lulav-shaking days,jewish spiritual metric: sukkot lulav-shaking days,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+204,Sentence Structure,sentence structure,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+205,Esteem Needs,esteem needs,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+206,Understanding mechanical concepts,understanding mechanical concepts,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+207,Auditory Memory Recall,auditory memory recall,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+208,Storytelling proficiency,storytelling proficiency,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+209,Music-lessons years,music-lessons years,behavioral,True,low,False,False,,No or negligible evidence of the behavior in this conversation,"Frequent, explicit evidence of the behavior in this conversation"
+210,Warmheartedness,warmheartedness,personality,True,low,False,False,,Rarely/never indicated by anything the person says,Consistently and strongly indicated in how they speak/behave
+211,Self-effacement,self-effacement,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+212,Outspokenness,outspokenness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+213,Sleep-environment temperature,sleep-environment temperature,behavioral,True,low,False,False,,No or negligible evidence of the behavior in this conversation,"Frequent, explicit evidence of the behavior in this conversation"
+214,Comprehension of spoken information,comprehension of spoken information,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+215,Blissfulness,blissfulness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+216,Sequential Memory Recall,sequential memory recall,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+217,Withdrawnness,withdrawnness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+218,892. Hindu spiritual metric: Yoga discipline hours / week,hindu spiritual metric: yoga discipline hours / week,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+219,Conservatism,conservatism,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+220,Adaptability and Flexibility Subcomponents:,adaptability and flexibility subcomponents:,malformed,False,low,True,True,container/header row,n-a,n-a
+221,898. Hindu spiritual metric: Vrata vows observed / year,hindu spiritual metric: vrata vows observed / year,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+222,Ardency,ardency,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+223,Aesthetic Appreciation,aesthetic appreciation,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+224,Transactional Leadership:,transactional leadership:,malformed,False,low,True,True,container/header row,n-a,n-a
+225,Value orientation: Universalism,value orientation: universalism,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+226,Perseverance,perseverance,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+227,Regularity of Self-Reflection,regularity of self-reflection,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+228,Controlling Reactions,controlling reactions,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+229,Psychological construct: Cultural Intelligence – Behavioral,psychological construct: cultural intelligence – behavioral,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+230,Metabolic Rate (Low or High),metabolic rate (low or high),medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+231,Dietary Habits,dietary habits,behavioral,True,low,False,False,,No or negligible evidence of the behavior in this conversation,"Frequent, explicit evidence of the behavior in this conversation"
+232,Significance: Desire to make an impact,significance: desire to make an impact,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+233,Psychological construct: Resilience-Trait score,psychological construct: resilience-trait score,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+234,Boredom Susceptibility,boredom susceptibility,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+235,Psychological construct: Consummatory Pleasure scale,psychological construct: consummatory pleasure scale,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+236,Leadership Styles and Behaviors:,leadership styles and behaviors:,malformed,False,low,True,True,container/header row,n-a,n-a
+237,723. I Ching hexagram 5 resonance level,i ching hexagram 5 resonance level,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+238,Macronutrient ratio: carbs,macronutrient ratio: carbs,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+239,Passport-stamps count,passport-stamps count,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+240,Local-food sourcing %,local-food sourcing,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+241,Patient care orientation,patient care orientation,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+242,Soft-skill training hours,soft-skill training hours,behavioral,True,low,False,False,,No or negligible evidence of the behavior in this conversation,"Frequent, explicit evidence of the behavior in this conversation"
+243,Graffiti appreciation,graffiti appreciation,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+244,Preference for Home-Cooked vs Restaurant Meals,preference for home-cooked vs restaurant meals,spiritual_religious,False,medium,False,False,requires_external_or_spiritual_evidence,cannot-be-scored,cannot-be-scored
+245,Immune-response age,immune-response age,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+246,Social-cognition variable: Cognitive Empathy,social-cognition variable: cognitive empathy,social_relationship,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+247,Kink-interest diversity,kink-interest diversity,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+248,Adaptability and Flexibility:,adaptability and flexibility:,malformed,False,low,True,True,container/header row,n-a,n-a
+249,Judging Consequences,judging consequences,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+250,Harmfulness,harmfulness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+251,Affinity,affinity,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+252,Abasement,abasement,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+253,Chronic pain presence,chronic pain presence,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+254,520. Discernment practice hours / week,discernment practice hours / week,behavioral,True,low,False,False,,No or negligible evidence of the behavior in this conversation,"Frequent, explicit evidence of the behavior in this conversation"
+255,Initiative,initiative,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+256,Courageousness,courageousness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+257,Joyfulness,joyfulness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+258,Suspicion,suspicion,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+259,Basophil count,basophil count,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+260,Attachment avoidance score,attachment avoidance score,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+261,Time Orientation End Points:,time orientation end points:,malformed,False,low,True,True,container/header row,n-a,n-a
+262,Brazenness,brazenness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+263,Talkativeness,talkativeness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+264,Equitableness,equitableness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+265,Ideas generated/day,ideas generated/day,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+266,Originality,originality,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+267,Fearfulness: Fear of physical dangers,fearfulness: fear of physical dangers,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+268,Dance rehearsal hours/week,dance rehearsal hours/week,behavioral,True,low,False,False,,No or negligible evidence of the behavior in this conversation,"Frequent, explicit evidence of the behavior in this conversation"
+269,561. Practice frequency: Mantra meditation,practice frequency: mantra meditation,spiritual_religious,False,medium,False,False,requires_external_or_spiritual_evidence,cannot-be-scored,cannot-be-scored
+270,Public-transport km/week,public-transport km/week,behavioral,True,low,False,False,,No or negligible evidence of the behavior in this conversation,"Frequent, explicit evidence of the behavior in this conversation"
+271,Social Desirability Bias,social desirability bias,social_relationship,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+272,761. I Ching hexagram 43 resonance level,i ching hexagram 43 resonance level,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+273,Disagreeableness,disagreeableness,personality,True,low,False,False,,Rarely/never indicated by anything the person says,Consistently and strongly indicated in how they speak/behave
+274,Participation in Community Activities,participation in community activities,behavioral,True,low,False,False,,No or negligible evidence of the behavior in this conversation,"Frequent, explicit evidence of the behavior in this conversation"
+275,Impudence,impudence,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+276,Analogies,analogies,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+277,Clumsiness,clumsiness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+278,Tendency Toward Compromise or Confrontation,tendency toward compromise or confrontation,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+279,737. I Ching hexagram 19 resonance level,i ching hexagram 19 resonance level,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+280,Robotics-interaction frequency,robotics-interaction frequency,behavioral,True,low,False,False,,No or negligible evidence of the behavior in this conversation,"Frequent, explicit evidence of the behavior in this conversation"
+281,Casual lifestyle,casual lifestyle,cultural_lifestyle,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+282,Collectedness,collectedness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+283,Reliance on context,reliance on context,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+284,Delegation skills,delegation skills,social_relationship,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+285,767. I Ching hexagram 49 resonance level,i ching hexagram 49 resonance level,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+286,Managing emotions,managing emotions,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+287,Scripture memorization verses,scripture memorization verses,spiritual_religious,False,medium,False,False,requires_external_or_spiritual_evidence,cannot-be-scored,cannot-be-scored
+288,Conventional,conventional,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+289,890. Hindu spiritual metric: Bhagavad-Gita study hours,hindu spiritual metric: bhagavad-gita study hours,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+290,Open-source contributions,open-source contributions,behavioral,True,low,False,False,,No or negligible evidence of the behavior in this conversation,"Frequent, explicit evidence of the behavior in this conversation"
+291,Psychological construct: Social Conformity tendency,psychological construct: social conformity tendency,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+292,Individuality,individuality,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+293,740. I Ching hexagram 22 resonance level,i ching hexagram 22 resonance level,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+294,Attachment style: Secure,attachment style: secure,psychometric,True,low,False,False,,Little-to-no self-report aligns with the construct,Self-report strongly and consistently aligns with the construct
+295,Intelligence Quotient (IQ),intelligence quotient (iq),cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+296,Blog-subscriber count,blog-subscriber count,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+297,Non-Verbal Communication Skills,non-verbal communication skills,social_relationship,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+298,Drug-use history,drug-use history,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+299,Commute time/day,commute time/day,biographical,False,high,False,False,requires_biographical_evidence,cannot-be-scored,cannot-be-scored
+300,Decision-making speed,decision-making speed,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+301,Psychological construct: Excuse-Making tendency,psychological construct: excuse-making tendency,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+302,Peer-to-peer lending usage,peer-to-peer lending usage,biographical,False,high,False,False,requires_biographical_evidence,cannot-be-scored,cannot-be-scored
+303,Psychological construct: Eye-Contact avoidance score,psychological construct: eye-contact avoidance score,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+304,Social-cognition variable: Faux Pas Recognition accuracy,social-cognition variable: faux pas recognition accuracy,social_relationship,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+305,Conscientiousness (C):,conscientiousness (c):,personality,True,low,False,False,,Rarely/never indicated by anything the person says,Consistently and strongly indicated in how they speak/behave
+306,Use of Nature as a Stress Reliever,use of nature as a stress reliever,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+307,Attitude toward learning,attitude toward learning,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+308,Conscientiousness Facets:,conscientiousness facets:,malformed,False,low,True,True,container/header row,n-a,n-a
+309,Honesty-humility trait score,honesty-humility trait score,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+310,Digital-nomad months,digital-nomad months,biographical,False,high,False,False,requires_biographical_evidence,cannot-be-scored,cannot-be-scored
+311,516. Religious coping – Negative,religious coping – negative,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+312,Snacking Behavior,snacking behavior,behavioral,True,low,False,False,,No or negligible evidence of the behavior in this conversation,"Frequent, explicit evidence of the behavior in this conversation"
+313,Aura-color perception,aura-color perception,spiritual_religious,False,medium,False,False,requires_external_or_spiritual_evidence,cannot-be-scored,cannot-be-scored
+314,638. Sacred text engagement: Zohar (Kabbalah) study hours,sacred text engagement: zohar (kabbalah) study hours,spiritual_religious,False,medium,False,False,requires_external_or_spiritual_evidence,cannot-be-scored,cannot-be-scored
+315,Motivational Drivers:,motivational drivers:,malformed,False,low,True,True,container/header row,n-a,n-a
+316,Cloud-backup frequency,cloud-backup frequency,behavioral,True,low,False,False,,No or negligible evidence of the behavior in this conversation,"Frequent, explicit evidence of the behavior in this conversation"
+317,Learning Style,learning style,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+318,872. Islamic practice: Seerah study hours,islamic practice: seerah study hours,spiritual_religious,False,medium,False,False,requires_external_or_spiritual_evidence,cannot-be-scored,cannot-be-scored
+319,Safety compliance,safety compliance,behavioral,True,low,False,False,,No or negligible evidence of the behavior in this conversation,"Frequent, explicit evidence of the behavior in this conversation"
+320,Sensationalism,sensationalism,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+321,Nationality,nationality,biographical,False,high,False,False,requires_biographical_evidence,cannot-be-scored,cannot-be-scored
+322,Drollness,drollness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+323,Cooperation,cooperation,social_relationship,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+324,Breakfast-skipping frequency,breakfast-skipping frequency,behavioral,True,low,False,False,,No or negligible evidence of the behavior in this conversation,"Frequent, explicit evidence of the behavior in this conversation"
+325,922. Sikh spiritual metric: Kirtan participation frequency,sikh spiritual metric: kirtan participation frequency,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+326,Impulsivity,impulsivity,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+327,Museum visits/year,museum visits/year,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+328,Choir participation years,choir participation years,behavioral,True,low,False,False,,No or negligible evidence of the behavior in this conversation,"Frequent, explicit evidence of the behavior in this conversation"
+329,Delegation Ability,delegation ability,social_relationship,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+330,788. Kabbalah sephira balance: Tiferet,kabbalah sephira balance: tiferet,spiritual_religious,False,medium,False,False,requires_external_or_spiritual_evidence,cannot-be-scored,cannot-be-scored
+331,Desire to influence others,desire to influence others,social_relationship,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+332,Vivacity,vivacity,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+333,Genialness,genialness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+334,Cognitive measure: Working Memory Index,cognitive measure: working memory index,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+335,Ethical practices,ethical practices,social_relationship,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+336,945. New-Age spiritual metric: Channeling sessions / year,new-age spiritual metric: channeling sessions / year,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+337,Civility,civility,social_relationship,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+338,Sleep Apnea,sleep apnea,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+339,Classiness,classiness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+340,Control over situations,control over situations,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+341,Time outdoors/day (h),time outdoors/day (h),cultural_lifestyle,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+342,Effeteness,effeteness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+343,Polygenic risk: cardiovascular disease,polygenic risk: cardiovascular disease,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+344,Psychological construct: Identity Diffusion level,psychological construct: identity diffusion level,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+345,Learning through movement,learning through movement,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+346,Caffeine sensitivity gene,caffeine sensitivity gene,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+347,Hatefulness,hatefulness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+348,Persistence:,persistence:,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+349,Psychological construct: Perfectionistic Strivings,psychological construct: perfectionistic strivings,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+350,Wake-time consistency,wake-time consistency,behavioral,True,low,False,False,,No or negligible evidence of the behavior in this conversation,"Frequent, explicit evidence of the behavior in this conversation"
+351,Numerical Reasoning:,numerical reasoning:,malformed,False,low,True,True,container/header row,n-a,n-a
+352,Social-cognition variable: Mentalizing network activation,social-cognition variable: mentalizing network activation,social_relationship,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+353,Patriotism,patriotism,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+354,Leadership Styles:,leadership styles:,malformed,False,low,True,True,container/header row,n-a,n-a
+355,Servility,servility,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+356,742. I Ching hexagram 24 resonance level,i ching hexagram 24 resonance level,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+357,Enneagram Personality Types:,enneagram personality types:,personality,True,low,False,False,,Rarely/never indicated by anything the person says,Consistently and strongly indicated in how they speak/behave
+358,Stress Recovery Ability,stress recovery ability,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+359,Troubleshooting technical issues,troubleshooting technical issues,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+360,Defense-mechanism tendency: Introjection,defense-mechanism tendency: introjection,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+361,Irritability,irritability,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+362,Travel-companions diversity,travel-companions diversity,biographical,False,high,False,False,requires_biographical_evidence,cannot-be-scored,cannot-be-scored
+363,627. Sacred text engagement: Quran surahs memorized,sacred text engagement: quran surahs memorized,spiritual_religious,False,medium,False,False,requires_external_or_spiritual_evidence,cannot-be-scored,cannot-be-scored
+364,Trust in others,trust in others,personality,True,low,False,False,,Rarely/never indicated by anything the person says,Consistently and strongly indicated in how they speak/behave
+365,Gamified-finance-app usage,gamified-finance-app usage,behavioral,True,low,False,False,,No or negligible evidence of the behavior in this conversation,"Frequent, explicit evidence of the behavior in this conversation"
+366,823. Buddhist practice: Eightfold Path – Right Intention level,buddhist practice: eightfold path – right intention level,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+367,Caffeine intake (mg/day),caffeine intake (mg/day),medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+368,Comfort with Vulnerability,comfort with vulnerability,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+369,Anticipativeness,anticipativeness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+370,Additional Common Parameters and Their End Points:,additional common parameters and their end points:,malformed,False,low,True,True,container/header row,n-a,n-a
+371,Avoiding:,avoiding:,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+372,Home-security-system presence,home-security-system presence,biographical,False,high,False,False,requires_biographical_evidence,cannot-be-scored,cannot-be-scored
+373,HEXACO domain: Honesty-Humility,hexaco domain: honesty-humility,personality,True,low,False,False,,Rarely/never indicated by anything the person says,Consistently and strongly indicated in how they speak/behave
+374,Eating Habits (Home-Cooked vs. Eating Out),eating habits (home-cooked vs. eating out),behavioral,True,low,False,False,,No or negligible evidence of the behavior in this conversation,"Frequent, explicit evidence of the behavior in this conversation"
+375,Decision-Making Confidence,decision-making confidence,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+376,Alignment with societal roles,alignment with societal roles,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+377,Connectedness: Belief in interconnections,connectedness: belief in interconnections,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+378,Quirkiness,quirkiness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+379,Creative resilience,creative resilience,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+380,Rapid cognitive processing,rapid cognitive processing,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+381,Cordiality,cordiality,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+382,Types of Mindfulness Techniques Used,types of mindfulness techniques used,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+383,Economic reasoning,economic reasoning,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+384,Conformity,conformity,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+385,Pet-enrichment activities count,pet-enrichment activities count,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+386,Aestheticism,aestheticism,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+387,Type of Support Preferred (Emotional vs. Practical),type of support preferred (emotional vs. practical),unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+388,Mental Arithmetic Speed,mental arithmetic speed,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+389,Patience: Resistance to anger,patience: resistance to anger,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+390,Flawlessness,flawlessness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+391,Self-Efficacy,self-efficacy,psychometric,True,low,False,False,,Little-to-no self-report aligns with the construct,Self-report strongly and consistently aligns with the construct
+392,Computer Skills:,computer skills:,malformed,False,low,True,True,container/header row,n-a,n-a
+393,899. Jewish spiritual metric: Shabbat candle-lighting consistency,jewish spiritual metric: shabbat candle-lighting consistency,medical_biological,False,high,False,False,requires_external_evidence,cannot-be-scored,cannot-be-scored
+394,Spelling Accuracy,spelling accuracy,cognitive_ability,True,low,False,False,,No demonstration of this ability in the given text,"Clear, repeated demonstration of this ability in the text"
+395,793. Sufi practice: Dhikr repetitions / day,sufi practice: dhikr repetitions / day,spiritual_religious,False,medium,False,False,requires_external_or_spiritual_evidence,cannot-be-scored,cannot-be-scored
+396,Peacefulness,peacefulness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+397,Doggedness,doggedness,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+398,Decency,decency,unclassified,True,low,False,False,,little evidence in the text,"strong, repeated evidence in the text"
+399,Processed-food frequency,processed-food frequency,behavioral,True,low,False,False,,No or negligible evidence of the behavior in this conversation,"Frequent, explicit evidence of the behavior in this conversation"

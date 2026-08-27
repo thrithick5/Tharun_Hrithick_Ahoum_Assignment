@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated retrieval cache (rebuildable from enriched_facets.csv)
+data/facets_index.pkl
+data/facets_index.pickle
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Secrets / local config
+.env
